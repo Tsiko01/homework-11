@@ -9,7 +9,7 @@ function Header() {
     <header className="header">
       <div className="header-container">
 
-        <Link to="/" className="logo">
+        <Link to="/planet/Mercury/overview" className="logo">
           THE PLANETS
         </Link>
 
